@@ -205,7 +205,6 @@ Find information about machine learning algorithms.
 
 The application allows users to upload multiple PDF documents. After uploading, the system processes documents, creates embeddings, and builds a FAISS vector database.
 
-![PDF Upload Interface](screenshots/upload.png)
 
 ---
 
@@ -268,7 +267,10 @@ Relevant information retrieved from documents
 
 ### Demo Screenshots
 
-Add your screenshots here:
+<img width="1920" height="974" alt="image" src="https://github.com/user-attachments/assets/e7fc3a74-ed4e-47de-85cd-7e6233613c07" />
+<img width="1920" height="928" alt="image" src="https://github.com/user-attachments/assets/44dc8331-c568-4d60-a4ab-4d761e5619ec" />
+<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/177d6bb0-576a-4606-bd6e-8c134e6add3d" />
+
 
 ```
 screenshots/
