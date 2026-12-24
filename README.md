@@ -272,12 +272,9 @@ Add your screenshots here:
 
 ```
 screenshots/
-
-<img width="1920" height="978" alt="image" src="https://github.com/user-attachments/assets/a1ff6dfa-6053-4844-8b28-9eeae048f52f" />
-
-<img width="1920" height="932" alt="image" src="https://github.com/user-attachments/assets/8301168c-b262-484e-8bed-ed9f9c7cbcd7" />
-
-<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/6498712c-5ce4-49d7-9214-6527e5d86feb" />
+<img width="1920" height="974" alt="image" src="https://github.com/user-attachments/assets/e7fc3a74-ed4e-47de-85cd-7e6233613c07" />
+<img width="1920" height="928" alt="image" src="https://github.com/user-attachments/assets/44dc8331-c568-4d60-a4ab-4d761e5619ec" />
+<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/177d6bb0-576a-4606-bd6e-8c134e6add3d" />
 
 ```
 
